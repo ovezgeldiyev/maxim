@@ -1,0 +1,143 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  @include blockchain-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  // @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 28px;
+  }
+  h2 {
+    font-size: 32px;
+  }
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+  @include hero-xlg-xxlg;
+  @include join-xlg-xxlg;
+  @include governance-xlg-xxlg;
+  @include model-xlg-xxlg;
+  @include token-xlg-xxlg;
+
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1 {
+    font-size: 54px;
+  }
+  h2 {
+    font-size: 28px;
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include join-lg-xlg;
+  @include product-lg-xlg;
+  @include benefits-lg-xlg;
+  @include model-lg-xlg;
+  @include token-lg-xlg;
+
+}
+// 930px
+@include md-lg {
+  @include join-md-lg;
+  @include roadmap-md-lg;
+  @include partner-md-lg;
+
+}
+// 840px
+@include md-lg-extra {
+  @include product-md-lg-extra;
+  @include blockchain-md-lg-extra;
+  @include benefits-md-lg-extra;
+  @include model-md-lg-extra;
+
+}
+// 750px
+@include sm-md {
+  @include nft-sm-md;
+  @include governance-sm-md;
+  @include token-sm-md;
+  @include roadmap-sm-md;
+  @include partner-sm-md;
+  @include footer-sm-md;
+
+}
+// 650px
+@include sm-md-extra {
+  // @include hero-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h1 {
+    font-size: 44px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+  h6 {
+    font-size: 10px;
+    letter-spacing: 4.76px;
+    text-align: center;
+    &.sm {
+      letter-spacing: 0.6px;
+    }
+  }
+  body {
+    font-size: 14px;
+  }
+  .anchor {
+    top: -70px;
+  }
+  @include hero-xsm-sm;
+  @include join-xsm-sm;
+  @include nft-xsm-sm;
+  @include product-xsm-sm;
+  @include blockchain-xsm-sm;
+  @include governance-xsm-sm;
+  @include benefits-xsm-sm;
+  @include token-xsm-sm;
+  @include model-xsm-sm;
+  @include roadmap-xsm-sm;
+  @include footer-xsm-sm;
+
+}
+// 440px
+@include xxsm-xsm {
+  // @include hero-xxsm-xsm;
+}
+// 370px
+@include xxxsm-xxsm {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 34px;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  h6 {
+    font-size: 9px;
+    padding: 3px 5px;
+  }
+  body {
+    font-size: 13px;
+  }
+  .button {
+    &.primary {
+      font-size: 16px;
+      padding: 17px;
+    }
+  }
+  @include join-xxxsm-xxsm;
+}
